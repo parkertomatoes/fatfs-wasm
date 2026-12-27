@@ -1,6 +1,6 @@
 {
   "name": "fatfs-wasm",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "High level bindings over a WASM port of FatFS by ChaN",
   "main": "./dist/fatfs.min.js",
   "module": "./dist/fatfs.min.mjs",
@@ -14,8 +14,13 @@
   "devDependencies": {
     "tslib": "^2.7.0",
     "typedoc": "^0.28.20",
-    "typedoc-plugin-markdown": "^3.15.3",
+    "typedoc-plugin-markdown": "^4.14.1",
     "vite": "^8.0.16",
     "vitest": "^4.0.0"
+  },
+  "overrides": {
+    "typedoc": {
+      "minimatch": "^11.0.8"
+    }
   }
 }
